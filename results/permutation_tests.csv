@@ -1,0 +1,151 @@
+experiment,model,seed,alpha,variant,permutation_seed,error,passed
+Main comparison,MLP,42,0.0,Original,123,0.0,True
+Main comparison,MLP,42,0.0,Original,124,0.0,True
+Main comparison,MLP,42,0.0,Original,125,0.0,True
+Main comparison,GCN,42,0.0,Original,123,7.152557373046875e-07,True
+Main comparison,GCN,42,0.0,Original,124,5.960464477539062e-07,True
+Main comparison,GCN,42,0.0,Original,125,7.152557373046875e-07,True
+Main comparison,MLP,42,0.5,Original,123,0.0,True
+Main comparison,MLP,42,0.5,Original,124,0.0,True
+Main comparison,MLP,42,0.5,Original,125,0.0,True
+Main comparison,GCN,42,0.5,Original,123,1.430511474609375e-06,True
+Main comparison,GCN,42,0.5,Original,124,1.430511474609375e-06,True
+Main comparison,GCN,42,0.5,Original,125,1.9073486328125e-06,True
+Main comparison,MLP,42,1.0,Original,123,0.0,True
+Main comparison,MLP,42,1.0,Original,124,0.0,True
+Main comparison,MLP,42,1.0,Original,125,0.0,True
+Main comparison,GCN,42,1.0,Original,123,7.152557373046875e-07,True
+Main comparison,GCN,42,1.0,Original,124,4.76837158203125e-07,True
+Main comparison,GCN,42,1.0,Original,125,7.152557373046875e-07,True
+Edge ablation,GCN,42,1.0,Original,123,7.152557373046875e-07,True
+Edge ablation,GCN,42,1.0,Original,124,4.76837158203125e-07,True
+Edge ablation,GCN,42,1.0,Original,125,7.152557373046875e-07,True
+Edge ablation,GCN,42,1.0,50% removed,123,1.7881393432617188e-07,True
+Edge ablation,GCN,42,1.0,50% removed,124,1.7881393432617188e-07,True
+Edge ablation,GCN,42,1.0,50% removed,125,1.7881393432617188e-07,True
+Edge ablation,GCN,42,1.0,No edges,123,0.0,True
+Edge ablation,GCN,42,1.0,No edges,124,0.0,True
+Edge ablation,GCN,42,1.0,No edges,125,0.0,True
+Edge ablation,GCN,42,1.0,Rewired,123,4.470348358154297e-08,True
+Edge ablation,GCN,42,1.0,Rewired,124,5.960464477539063e-08,True
+Edge ablation,GCN,42,1.0,Rewired,125,4.470348358154297e-08,True
+Main comparison,MLP,43,0.0,Original,123,0.0,True
+Main comparison,MLP,43,0.0,Original,124,0.0,True
+Main comparison,MLP,43,0.0,Original,125,0.0,True
+Main comparison,GCN,43,0.0,Original,123,5.960464477539062e-07,True
+Main comparison,GCN,43,0.0,Original,124,4.76837158203125e-07,True
+Main comparison,GCN,43,0.0,Original,125,7.152557373046875e-07,True
+Main comparison,MLP,43,0.5,Original,123,0.0,True
+Main comparison,MLP,43,0.5,Original,124,0.0,True
+Main comparison,MLP,43,0.5,Original,125,0.0,True
+Main comparison,GCN,43,0.5,Original,123,1.1920928955078125e-06,True
+Main comparison,GCN,43,0.5,Original,124,1.430511474609375e-06,True
+Main comparison,GCN,43,0.5,Original,125,9.5367431640625e-07,True
+Main comparison,MLP,43,1.0,Original,123,0.0,True
+Main comparison,MLP,43,1.0,Original,124,0.0,True
+Main comparison,MLP,43,1.0,Original,125,0.0,True
+Main comparison,GCN,43,1.0,Original,123,4.76837158203125e-07,True
+Main comparison,GCN,43,1.0,Original,124,4.76837158203125e-07,True
+Main comparison,GCN,43,1.0,Original,125,4.76837158203125e-07,True
+Edge ablation,GCN,43,1.0,Original,123,4.76837158203125e-07,True
+Edge ablation,GCN,43,1.0,Original,124,4.76837158203125e-07,True
+Edge ablation,GCN,43,1.0,Original,125,4.76837158203125e-07,True
+Edge ablation,GCN,43,1.0,50% removed,123,2.384185791015625e-07,True
+Edge ablation,GCN,43,1.0,50% removed,124,2.384185791015625e-07,True
+Edge ablation,GCN,43,1.0,50% removed,125,2.384185791015625e-07,True
+Edge ablation,GCN,43,1.0,No edges,123,0.0,True
+Edge ablation,GCN,43,1.0,No edges,124,0.0,True
+Edge ablation,GCN,43,1.0,No edges,125,0.0,True
+Edge ablation,GCN,43,1.0,Rewired,123,8.940696716308594e-08,True
+Edge ablation,GCN,43,1.0,Rewired,124,8.940696716308594e-08,True
+Edge ablation,GCN,43,1.0,Rewired,125,5.960464477539063e-08,True
+Main comparison,MLP,44,0.0,Original,123,0.0,True
+Main comparison,MLP,44,0.0,Original,124,0.0,True
+Main comparison,MLP,44,0.0,Original,125,0.0,True
+Main comparison,GCN,44,0.0,Original,123,9.5367431640625e-07,True
+Main comparison,GCN,44,0.0,Original,124,9.5367431640625e-07,True
+Main comparison,GCN,44,0.0,Original,125,9.5367431640625e-07,True
+Main comparison,MLP,44,0.5,Original,123,0.0,True
+Main comparison,MLP,44,0.5,Original,124,0.0,True
+Main comparison,MLP,44,0.5,Original,125,0.0,True
+Main comparison,GCN,44,0.5,Original,123,9.5367431640625e-07,True
+Main comparison,GCN,44,0.5,Original,124,9.5367431640625e-07,True
+Main comparison,GCN,44,0.5,Original,125,9.5367431640625e-07,True
+Main comparison,MLP,44,1.0,Original,123,0.0,True
+Main comparison,MLP,44,1.0,Original,124,0.0,True
+Main comparison,MLP,44,1.0,Original,125,0.0,True
+Main comparison,GCN,44,1.0,Original,123,4.76837158203125e-07,True
+Main comparison,GCN,44,1.0,Original,124,4.76837158203125e-07,True
+Main comparison,GCN,44,1.0,Original,125,4.76837158203125e-07,True
+Edge ablation,GCN,44,1.0,Original,123,4.76837158203125e-07,True
+Edge ablation,GCN,44,1.0,Original,124,4.76837158203125e-07,True
+Edge ablation,GCN,44,1.0,Original,125,4.76837158203125e-07,True
+Edge ablation,GCN,44,1.0,50% removed,123,2.384185791015625e-07,True
+Edge ablation,GCN,44,1.0,50% removed,124,1.7881393432617188e-07,True
+Edge ablation,GCN,44,1.0,50% removed,125,2.384185791015625e-07,True
+Edge ablation,GCN,44,1.0,No edges,123,0.0,True
+Edge ablation,GCN,44,1.0,No edges,124,0.0,True
+Edge ablation,GCN,44,1.0,No edges,125,0.0,True
+Edge ablation,GCN,44,1.0,Rewired,123,8.940696716308594e-08,True
+Edge ablation,GCN,44,1.0,Rewired,124,8.940696716308594e-08,True
+Edge ablation,GCN,44,1.0,Rewired,125,8.940696716308594e-08,True
+Main comparison,MLP,45,0.0,Original,123,0.0,True
+Main comparison,MLP,45,0.0,Original,124,0.0,True
+Main comparison,MLP,45,0.0,Original,125,0.0,True
+Main comparison,GCN,45,0.0,Original,123,7.152557373046875e-07,True
+Main comparison,GCN,45,0.0,Original,124,7.152557373046875e-07,True
+Main comparison,GCN,45,0.0,Original,125,4.76837158203125e-07,True
+Main comparison,MLP,45,0.5,Original,123,0.0,True
+Main comparison,MLP,45,0.5,Original,124,0.0,True
+Main comparison,MLP,45,0.5,Original,125,0.0,True
+Main comparison,GCN,45,0.5,Original,123,1.9073486328125e-06,True
+Main comparison,GCN,45,0.5,Original,124,1.9073486328125e-06,True
+Main comparison,GCN,45,0.5,Original,125,1.9073486328125e-06,True
+Main comparison,MLP,45,1.0,Original,123,0.0,True
+Main comparison,MLP,45,1.0,Original,124,0.0,True
+Main comparison,MLP,45,1.0,Original,125,0.0,True
+Main comparison,GCN,45,1.0,Original,123,4.76837158203125e-07,True
+Main comparison,GCN,45,1.0,Original,124,4.76837158203125e-07,True
+Main comparison,GCN,45,1.0,Original,125,4.76837158203125e-07,True
+Edge ablation,GCN,45,1.0,Original,123,4.76837158203125e-07,True
+Edge ablation,GCN,45,1.0,Original,124,4.76837158203125e-07,True
+Edge ablation,GCN,45,1.0,Original,125,4.76837158203125e-07,True
+Edge ablation,GCN,45,1.0,50% removed,123,1.7881393432617188e-07,True
+Edge ablation,GCN,45,1.0,50% removed,124,2.384185791015625e-07,True
+Edge ablation,GCN,45,1.0,50% removed,125,2.384185791015625e-07,True
+Edge ablation,GCN,45,1.0,No edges,123,0.0,True
+Edge ablation,GCN,45,1.0,No edges,124,0.0,True
+Edge ablation,GCN,45,1.0,No edges,125,0.0,True
+Edge ablation,GCN,45,1.0,Rewired,123,7.450580596923828e-08,True
+Edge ablation,GCN,45,1.0,Rewired,124,8.940696716308594e-08,True
+Edge ablation,GCN,45,1.0,Rewired,125,7.450580596923828e-08,True
+Main comparison,MLP,46,0.0,Original,123,0.0,True
+Main comparison,MLP,46,0.0,Original,124,0.0,True
+Main comparison,MLP,46,0.0,Original,125,0.0,True
+Main comparison,GCN,46,0.0,Original,123,4.76837158203125e-07,True
+Main comparison,GCN,46,0.0,Original,124,4.76837158203125e-07,True
+Main comparison,GCN,46,0.0,Original,125,7.152557373046875e-07,True
+Main comparison,MLP,46,0.5,Original,123,0.0,True
+Main comparison,MLP,46,0.5,Original,124,0.0,True
+Main comparison,MLP,46,0.5,Original,125,0.0,True
+Main comparison,GCN,46,0.5,Original,123,9.5367431640625e-07,True
+Main comparison,GCN,46,0.5,Original,124,1.9073486328125e-06,True
+Main comparison,GCN,46,0.5,Original,125,1.430511474609375e-06,True
+Main comparison,MLP,46,1.0,Original,123,0.0,True
+Main comparison,MLP,46,1.0,Original,124,0.0,True
+Main comparison,MLP,46,1.0,Original,125,0.0,True
+Main comparison,GCN,46,1.0,Original,123,4.76837158203125e-07,True
+Main comparison,GCN,46,1.0,Original,124,4.76837158203125e-07,True
+Main comparison,GCN,46,1.0,Original,125,4.76837158203125e-07,True
+Edge ablation,GCN,46,1.0,Original,123,4.76837158203125e-07,True
+Edge ablation,GCN,46,1.0,Original,124,4.76837158203125e-07,True
+Edge ablation,GCN,46,1.0,Original,125,4.76837158203125e-07,True
+Edge ablation,GCN,46,1.0,50% removed,123,2.384185791015625e-07,True
+Edge ablation,GCN,46,1.0,50% removed,124,2.384185791015625e-07,True
+Edge ablation,GCN,46,1.0,50% removed,125,2.384185791015625e-07,True
+Edge ablation,GCN,46,1.0,No edges,123,0.0,True
+Edge ablation,GCN,46,1.0,No edges,124,0.0,True
+Edge ablation,GCN,46,1.0,No edges,125,0.0,True
+Edge ablation,GCN,46,1.0,Rewired,123,1.9371509552001953e-07,True
+Edge ablation,GCN,46,1.0,Rewired,124,1.7881393432617188e-07,True
+Edge ablation,GCN,46,1.0,Rewired,125,1.7881393432617188e-07,True

@@ -1,0 +1,4 @@
+experiment,model,tests,passed,max_error
+Edge ablation,GCN,60,60,7.152557373046875e-07
+Main comparison,GCN,45,45,1.9073486328125e-06
+Main comparison,MLP,45,45,0.0
